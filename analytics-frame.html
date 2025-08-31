@@ -9,6 +9,7 @@
       // https://gist.github.com/982883
       var uuid = function(a) {
         return a           // if the placeholder was passed, return
+          ? (              // a random number from 0 to 15
             a ^            // unless b is 8,
             Math.random()  // in which case
             * 16           // a random number from
